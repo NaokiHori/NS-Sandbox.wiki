@@ -9,7 +9,7 @@ f \left( x, y \right)
 \sin \left( \frac{2 \pi y}{L_y} \right)
 ```
 
-for each scalar field, and compare the resulting field with the analytical solution.
+for each scalar field ($u_x$, $u_y$, and $p$), and compare the resulting field with the analytical solution.
 
 For instance, 
 
