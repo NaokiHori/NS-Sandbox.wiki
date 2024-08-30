@@ -1,4 +1,4 @@
-# Discrete terms used to update $u_x$
+# Discrete terms used to update x velocity
 
 See [src/integrate/predict/compute_dux](https://github.com/NaokiHori/NS-Sandbox/blob/main/src/integrate/predict/compute_dux).
 
@@ -10,7 +10,7 @@ See [src/integrate/predict/compute_dux](https://github.com/NaokiHori/NS-Sandbox/
 
 <img src="https://raw.githubusercontent.com/NaokiHori/NS-Sandbox/artifacts/artifacts/compute_dux.png" width="50%" />
 
-# Discrete terms used to update $u_y$:
+# Discrete terms used to update y velocity
 
 See [src/integrate/predict/compute_duy](https://github.com/NaokiHori/NS-Sandbox/blob/main/src/integrate/predict/compute_duy).
 
