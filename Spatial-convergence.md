@@ -1,4 +1,6 @@
-# Discrete terms used to update $u_x$:
+# Discrete terms used to update $u_x$
+
+See [src/integrate/predict/compute_dux](https://github.com/NaokiHori/NS-Sandbox/blob/main/src/integrate/predict/compute_dux).
 
 - `advx`: $-u_x \partial u_x / \partial x$
 - `advy`: $-u_y \partial u_x / \partial y$
@@ -9,6 +11,8 @@
 <img src="https://raw.githubusercontent.com/NaokiHori/NS-Sandbox/artifacts/artifacts/compute_dux.png" width="50%" />
 
 # Discrete terms used to update $u_y$:
+
+See [src/integrate/predict/compute_duy](https://github.com/NaokiHori/NS-Sandbox/blob/main/src/integrate/predict/compute_duy).
 
 - `advx`: $-u_x \partial u_y / \partial x$
 - `advy`: $-u_y \partial u_y / \partial y$
